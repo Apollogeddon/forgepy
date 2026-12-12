@@ -54,7 +54,7 @@ The three share their first four stages, job for job:
 | `scan_runs_on` | `''` | Runner label for the scan (osv) stage, which runs in OSV-Scanner's image: a Linux runner that can run a job container, such as GitHub's hosted runners or a Kubernetes-mode runner set. Empty uses GitHub's `ubuntu-latest` in a private repository and `runs_on` in a public one; see [The scan (osv) stage's runner](#the-scan-osv-stages-runner) |
 | `working_directory` | `'.'` | Directory holding `pyproject.toml` |
 | `python_version` | `''` | Python version for every job. Empty reads the project's `.python-version`, and without one uses Forge.py's default; see [Python version](../configuration.md#python-version) |
-| `enable_secrets` | `true` | Run the Gitleaks secret scan |
+| `enable_secrets` | `true` | Run the Gitleaks secret scan (not on a `repository_dispatch`, such as `merge`'s `auto-merged`, which Gitleaks refuses: its commit was scanned on its pull request) |
 | `run_tests` | `true` | Run the test stage; `init --no-testing` sets it to `false` |
 | `run_build` | `true` | Run the build stage; `init --jython` sets it to `false`. Not in `website.yml` |
 | `sync_args` | `''` | Extra arguments for every `uv sync`, such as `--group` to pick a dependency group |
