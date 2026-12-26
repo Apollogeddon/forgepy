@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.1.3](https://github.com/Apollogeddon/forgepy/compare/v1.1.2...v1.1.3) (2026-12-26)
+
+
+### Bug Fixes
+
+* **ci:** upload the pages artifact a job before deploy, so deploy-pages finds it listed ([0dfa3ba](https://github.com/Apollogeddon/forgepy/commit/0dfa3bacb56d9c2e4d7e6a92400ff59aa88b8dd6))
+* **ci:** upload the pages artifact a job before deploy, so deploy-pages finds it listed ([3519350](https://github.com/Apollogeddon/forgepy/commit/35193503b5e4ca26b0aed338c01ef1c1b98d371a))
+* **deps:** bump filelock from 4.2.6 to 4.3.0 ([#106](https://github.com/Apollogeddon/forgepy/issues/106)) ([7c06587](https://github.com/Apollogeddon/forgepy/commit/7c065871aa740000f7eb574b0889abad96e17258))
+* **deps:** bump the dependencies group with 2 updates ([#110](https://github.com/Apollogeddon/forgepy/issues/110)) ([249cdf9](https://github.com/Apollogeddon/forgepy/commit/249cdf9a17a90d4e93a1b2c198940cb39f787dbc))
+* **deps:** bump the dependencies group with 2 updates ([#113](https://github.com/Apollogeddon/forgepy/issues/113)) ([ccf38bb](https://github.com/Apollogeddon/forgepy/commit/ccf38bb4173178e13c18fd8b7910f2f414a98fac))
+* **deps:** bump the dependencies group with 5 updates ([#101](https://github.com/Apollogeddon/forgepy/issues/101)) ([83064cb](https://github.com/Apollogeddon/forgepy/commit/83064cb297e64c51d43938131f691a674106c231))
+* **deps:** update uv-build requirement from &lt;0.14,&gt;=0.7 to &gt;=0.7,&lt;0.15 ([#114](https://github.com/Apollogeddon/forgepy/issues/114)) ([a837b85](https://github.com/Apollogeddon/forgepy/commit/a837b85f871b24049d529a33de8b2bfaa4d10ad5))
+
 ## [1.1.2](https://github.com/Apollogeddon/forgepy/compare/v1.1.1...v1.1.2) (2026-11-26)
 
 
